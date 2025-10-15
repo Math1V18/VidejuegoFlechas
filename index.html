@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de 2 Niveles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="levelInfo">Nivel 1</div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui">
+            <div id="instructions">
+                Mathias<br>
+                Villavicencio<br>
+            </div>
+            <div id="gameOver">
+                <h2>¡Perdiste!</h2>
+                <button class="button" onclick="resetGame()">Reintentar</button>
+            </div>
+            <div id="victory">
+                <h2>¡Felicidades! Completaste todos los niveles</h2>
+                <button class="button" onclick="resetGame()">Jugar de nuevo</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

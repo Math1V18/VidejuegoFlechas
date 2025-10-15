@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #1a1a2e;
+    font-family: Arial, sans-serif;
+}
+
+#gameContainer {
+    text-align: center;
+}
+
+#gameCanvas {
+    border: 3px solid #fff;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+#ui {
+    margin-top: 20px;
+    color: #fff;
+    font-size: 20px;
+}
+
+#levelInfo {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 24px;
+    color: #00ff88;
+}
+
+#instructions {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #aaa;
+}
+
+.button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #00ff88;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #00cc6a;
+}
+
+#gameOver {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+#victory {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(0, 255, 136, 0.2);
+    border-radius: 10px;
+}
